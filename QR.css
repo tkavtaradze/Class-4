@@ -1,0 +1,52 @@
+*{
+    margin: auto; 
+    box-sizing: border-box;
+}
+ 
+body {
+    height: 100vh;
+    background-color: rgb(179, 180, 183);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main {
+    width: 320px;
+    height: 497px;
+    background-color: white;
+}
+
+.QR { 
+
+    width: 288px;
+    height: 286px;
+    border-radius: 20px;
+    background-color: blue;
+}
+
+.box_1{
+    width: 287px;
+    height: 191px;
+    background-color: white;
+}
+
+.improve {
+    width: 288px;
+    height: 56px;
+    font-size: 22px;
+    font-weight: 700;
+    color: rgba(31, 49, 79, 1);
+    background-color: white;
+    text-align: center;
+}
+
+.scan {
+    width: 256px;
+    height: 57px;
+    font-size: 15px;
+    font-weight: 400px;
+    color: rgba(125, 136, 158, 1);
+    background-color: white;
+    text-align: center;
+}
